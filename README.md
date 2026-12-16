@@ -117,9 +117,10 @@ All tests demonstrate multi-page navigation with data sharing between steps usin
 
 ## 🚀 Setup Instructions
 
-### 1. Open project
+### 1. Clone the repository
 ```bash
-cd DemoQA.AutomationFramework
+git clone https://github.com/SiennaMillerOfficial/DemoQA.git
+cd DemoQA
 ```
 
 ### 2. Restore NuGet Packages
